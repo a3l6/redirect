@@ -1,0 +1,8 @@
+services:
+  redirect:
+    build: .
+    environment:
+      - PORT=${PORT:-5829}
+    ports:
+      - "${PORT:-5829}:${PORT:-5829}"
+    restart: unless-stopped
